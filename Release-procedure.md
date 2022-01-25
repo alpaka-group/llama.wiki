@@ -14,9 +14,8 @@
 # Release
 
 * Set release date in CHANGELOG.md and commit to release/develop branch.
-* Create a tag from the release/develop branch naming it v{MAJOR_VERSION}.{MINOR_VERSION}
 * Draft a new release on GitHub: https://github.com/alpaka-group/llama/releases.
-    * Select the previously created tag.
+    * Let Github created a tag from the release/develop branch naming it v{MAJOR_VERSION}.{MINOR_VERSION}
     * Release title: "Version {MAJOR_VERSION}.{MINOR_VERSION}"
     * Copy the section concering this release from CHANGELOG.md into the description.
     * Publish
