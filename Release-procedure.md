@@ -13,6 +13,7 @@
 
 # Release
 
+* Run `./update_single_header.sh` and commit to release/develop branch.
 * Set release date in CHANGELOG.md and commit to release/develop branch.
 * Draft a new release on GitHub: https://github.com/alpaka-group/llama/releases.
     * Let Github created a tag from the release/develop branch naming it v{MAJOR_VERSION}.{MINOR_VERSION}
