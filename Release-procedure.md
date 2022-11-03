@@ -18,6 +18,6 @@
 * Draft a new release on GitHub: https://github.com/alpaka-group/llama/releases.
     * Let Github created a tag from the release/develop branch naming it v{MAJOR_VERSION}.{MINOR_VERSION}
     * Release title: "Version {MAJOR_VERSION}.{MINOR_VERSION}"
-    * Copy the section concering this release from CHANGELOG.md into the description.
+    * Copy the section concerning this release from CHANGELOG.md into the description.
     * Publish
 * If any commits where added to the optional release branch, merge those back into develop.
