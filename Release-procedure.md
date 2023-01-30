@@ -7,7 +7,7 @@
 * Verify that the README.md is up-to-date.
 * Verify that the CHANGELOG.md is up-to-date.
 * Verify that `.zenodo.json` is up-to-date, especially regarding contributors.
-* Bump the version number in `llama.hpp` and `docs/conf.py`.
+* Bump the version number in `llama.hpp`, `docs/conf.py` and `CITATION.cff`.
 * Optionally create a release branch.
 * Test the release/develop branch in downstream projects (e.g. picongpu).
 
